@@ -8,8 +8,29 @@ Defend the wall with bow and fire across six chapters of dragon attacks, ending 
 
 **Play it:** https://wyrm-wall-archer.vercel.app
 
-
 ![wyrm-wall-archer Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
+        UI["render.js, fx.js"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["ridge, cloud, tower, props"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Features
 
