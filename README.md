@@ -8,6 +8,9 @@ Defend the wall with bow and fire across six chapters of dragon attacks, ending 
 
 **Play it:** https://wyrm-wall-archer.vercel.app
 
+
+![wyrm-wall-archer Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Six chapters** — Tutorial, Village, Canyon, Camp, Castle, and
